@@ -452,3 +452,28 @@ main.content {
     margin-bottom: 0.6rem;
   }
 }
+
+
+.paper-card.paper-card-working {
+  grid-template-columns: 2.8rem minmax(0, 1fr);
+  row-gap: 0.75rem;
+}
+
+.paper-card-working .paper-meta,
+.paper-card-working .paper-body {
+  grid-column: 2;
+}
+
+.paper-card-working .paper-meta p {
+  margin-bottom: 0;
+}
+
+.paper-card-working .paper-type {
+  margin-bottom: 0;
+}
+
+@media (max-width: 720px) {
+  .paper-card.paper-card-working {
+    grid-template-columns: 2rem minmax(0, 1fr);
+  }
+}

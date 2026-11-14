@@ -1,18 +1,15 @@
 ## Working Papers
 
 ::: {.paper-list}
-::: {.paper-card}
+::: {.paper-card .paper-card-working}
 ::: {.paper-meta}
-::: {.paper-type}
-Working paper
-:::
-
-ECONtribute Discussion Paper No. 430  
-September 2026
+[Working paper]{.paper-type} · ECONtribute Discussion Paper No. 430
 :::
 
 ::: {.paper-body}
 ### Recommendation Design, Pricing, and Regulation
+
+Revise and resubmit, *RAND Journal of Economics*
 
 ::: {.paper-topics}
 Platforms · Recommendations · Regulation
@@ -24,14 +21,9 @@ Platforms · Recommendations · Regulation
 :::
 :::
 
-::: {.paper-card}
+::: {.paper-card .paper-card-working}
 ::: {.paper-meta}
-::: {.paper-type}
-Working paper
-:::
-
-ECONtribute Discussion Paper No. 387  
-January 2026
+[Working paper]{.paper-type} · ECONtribute Discussion Paper No. 387
 :::
 
 ::: {.paper-body}
