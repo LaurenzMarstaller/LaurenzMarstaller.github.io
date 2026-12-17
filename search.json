@@ -4,7 +4,7 @@
     "href": "research.html",
     "title": "Research",
     "section": "",
-    "text": "I am interested in industrial organization and microeconomic theory, particularly the economics of digital markets, platforms, and consumer search.\n\n\n\n\n\nWorking paper · ECONtribute Discussion Paper No. 430\n\n\n\nRevise and resubmit, RAND Journal of Economics\n\nPlatforms · Recommendations · Regulation\n\nPDF\nAbstract. This paper studies how platforms jointly choose fees and recommendations and their implications for fee regulation. A platform charges sellers a commission rate and ranks products based on price and match-value. The analysis shows that price-sensitive rankings intensify seller competition, allowing the platform to extract more surplus. Commission-rate caps constrain fees, but platforms may respond by making recommendations less price-sensitive, attenuating consumer-surplus gains. By contrast, capped nominal fees can be more effective because they shift the platform’s incentives toward transaction volume rather than transaction value. Effective fee regulation must therefore account for how platforms adjust their recommendation policies in response.\n\n\n\n\nWorking paper · ECONtribute Discussion Paper No. 387\n\n\n\n\nConsumer search · Privacy · Price discrimination\n\nPDF\nAbstract. Heterogeneous search costs enable price discrimination, which I study in the canonical Wolinsky (1986) sequential search setting. Firms observe a public signal of a consumer’s search cost before posting a personalized price. The welfare effects of search-cost-based price discrimination depend on the distribution of search costs. For sufficiently small search costs, all consumers participate, and price discrimination reduces consumer surplus. When search costs are sufficiently dispersed, price discrimination reduces participation; its effect on consumer surplus is ambiguous and decomposed into three forces. This decomposition guides optimal information design: the consumer-surplus-maximizing policy is a binary signal that separates low- and high-search-cost consumers.\n\n\n\n\n\n\n\n\n\n\nOngoing project\n\nStructural estimation · Auctions"
+    "text": "I am interested in industrial organization and microeconomic theory, particularly the economics of digital markets, platforms, and consumer search.\n\n\n\n\n\nWorking paper · ECONtribute Discussion Paper No. 430\n\n\n\nRevise and resubmit, RAND Journal of Economics\n\nPlatforms · Recommendations · Regulation\n\nPDF\nAbstract. This paper studies how platforms jointly choose fees and recommendations and their implications for fee regulation. A platform charges sellers a commission rate and ranks products based on price and match-value. The analysis shows that price-sensitive rankings intensify seller competition, allowing the platform to extract more surplus. Commission-rate caps constrain fees, but platforms may respond by making recommendations less price-sensitive, attenuating consumer-surplus gains. By contrast, capped nominal fees can be more effective because they shift the platform’s incentives toward transaction volume rather than transaction value. Effective fee regulation must therefore account for how platforms adjust their recommendation policies in response.\n\n\n\n\nWorking paper · ECONtribute Discussion Paper No. 387\n\n\n\n\nConsumer search · Privacy · Price discrimination\n\nPDF\nAbstract. Heterogeneous search costs enable price discrimination, which I study in the canonical Wolinsky (1986) sequential search setting. Firms observe a public signal of a consumer’s search cost before posting a personalized price. The welfare effects of search-cost-based price discrimination depend on the distribution of search costs. For sufficiently small search costs, all consumers participate, and price discrimination reduces consumer surplus. When search costs are sufficiently dispersed, price discrimination reduces participation; its effect on consumer surplus is ambiguous and decomposed into three forces. This decomposition guides optimal information design: the consumer-surplus-maximizing policy is a binary signal that separates low- and high-search-cost consumers.\n\n\n\n\n\n\n\n\n\n\nOngoing project\n\nStructural estimation · Auctions\n\n\n\nReplication package"
   },
   {
     "objectID": "research.html#working-papers",
@@ -18,35 +18,7 @@
     "href": "research.html#work-in-progress",
     "title": "Research",
     "section": "",
-    "text": "Ongoing project\n\nStructural estimation · Auctions"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Laurenz Marstaller",
-    "section": "",
-    "text": "PHD CANDIDATE IN ECONOMICS · UNIVERSITY OF BONN\n\n\n\nI am interested in industrial organization and microeconomic theory, particularly the economics of digital markets, platforms, and consumer search.\nResearch Email"
-  },
-  {
-    "objectID": "index.html#research",
-    "href": "index.html#research",
-    "title": "Laurenz Marstaller",
-    "section": "Research",
-    "text": "Research\nWorking papers and ongoing projects."
-  },
-  {
-    "objectID": "index.html#working-papers",
-    "href": "index.html#working-papers",
-    "title": "Laurenz Marstaller",
-    "section": "Working Papers",
-    "text": "Working Papers\n\n\n\nWorking paper · ECONtribute Discussion Paper No. 430\n\n\nRecommendation Design, Pricing, and Regulation\nRevise and resubmit, RAND Journal of Economics\n\nPlatforms · Recommendations · Regulation\n\nPDF\nAbstract. This paper studies how platforms jointly choose fees and recommendations and their implications for fee regulation. A platform charges sellers a commission rate and ranks products based on price and match-value. The analysis shows that price-sensitive rankings intensify seller competition, allowing the platform to extract more surplus. Commission-rate caps constrain fees, but platforms may respond by making recommendations less price-sensitive, attenuating consumer-surplus gains. By contrast, capped nominal fees can be more effective because they shift the platform’s incentives toward transaction volume rather than transaction value. Effective fee regulation must therefore account for how platforms adjust their recommendation policies in response.\n\n\n\n\nWorking paper · ECONtribute Discussion Paper No. 387\n\n\nPrivacy in Search Markets\n\nConsumer search · Privacy · Price discrimination\n\nPDF\nAbstract. Heterogeneous search costs enable price discrimination, which I study in the canonical Wolinsky (1986) sequential search setting. Firms observe a public signal of a consumer’s search cost before posting a personalized price. The welfare effects of search-cost-based price discrimination depend on the distribution of search costs. For sufficiently small search costs, all consumers participate, and price discrimination reduces consumer surplus. When search costs are sufficiently dispersed, price discrimination reduces participation; its effect on consumer surplus is ambiguous and decomposed into three forces. This decomposition guides optimal information design: the consumer-surplus-maximizing policy is a binary signal that separates low- and high-search-cost consumers."
-  },
-  {
-    "objectID": "index.html#work-in-progress",
-    "href": "index.html#work-in-progress",
-    "title": "Laurenz Marstaller",
-    "section": "Work in Progress",
-    "text": "Work in Progress\n\n\n\n\nOngoing project\n\nStructural estimation · Auctions\n\n\nStructural Estimation of Asymmetric IPV First-Price Auctions with Winner-Only Bid Data\n\n\n\nView the research page →"
+    "text": "Ongoing project\n\nStructural estimation · Auctions\n\n\n\nReplication package"
   },
   {
     "objectID": "legal.html",
@@ -89,5 +61,33 @@
     "title": "Impressum",
     "section": "",
     "text": "Subject to the applicable legal requirements, you have rights of access, rectification, erasure, restriction of processing, data portability, and objection. You may also lodge a complaint with a data-protection supervisory authority. The competent authority in North Rhine-Westphalia is the State Commissioner for Data Protection and Freedom of Information NRW.\nLast updated: 23 September 2026."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Laurenz Marstaller",
+    "section": "",
+    "text": "PHD CANDIDATE IN ECONOMICS · UNIVERSITY OF BONN\n\n\n\nI am interested in industrial organization and microeconomic theory, particularly the economics of digital markets, platforms, and consumer search.\nResearch Email"
+  },
+  {
+    "objectID": "index.html#research",
+    "href": "index.html#research",
+    "title": "Laurenz Marstaller",
+    "section": "Research",
+    "text": "Research\nWorking papers and ongoing projects."
+  },
+  {
+    "objectID": "index.html#working-papers",
+    "href": "index.html#working-papers",
+    "title": "Laurenz Marstaller",
+    "section": "Working Papers",
+    "text": "Working Papers\n\n\n\nWorking paper · ECONtribute Discussion Paper No. 430\n\n\nRecommendation Design, Pricing, and Regulation\nRevise and resubmit, RAND Journal of Economics\n\nPlatforms · Recommendations · Regulation\n\nPDF\nAbstract. This paper studies how platforms jointly choose fees and recommendations and their implications for fee regulation. A platform charges sellers a commission rate and ranks products based on price and match-value. The analysis shows that price-sensitive rankings intensify seller competition, allowing the platform to extract more surplus. Commission-rate caps constrain fees, but platforms may respond by making recommendations less price-sensitive, attenuating consumer-surplus gains. By contrast, capped nominal fees can be more effective because they shift the platform’s incentives toward transaction volume rather than transaction value. Effective fee regulation must therefore account for how platforms adjust their recommendation policies in response.\n\n\n\n\nWorking paper · ECONtribute Discussion Paper No. 387\n\n\nPrivacy in Search Markets\n\nConsumer search · Privacy · Price discrimination\n\nPDF\nAbstract. Heterogeneous search costs enable price discrimination, which I study in the canonical Wolinsky (1986) sequential search setting. Firms observe a public signal of a consumer’s search cost before posting a personalized price. The welfare effects of search-cost-based price discrimination depend on the distribution of search costs. For sufficiently small search costs, all consumers participate, and price discrimination reduces consumer surplus. When search costs are sufficiently dispersed, price discrimination reduces participation; its effect on consumer surplus is ambiguous and decomposed into three forces. This decomposition guides optimal information design: the consumer-surplus-maximizing policy is a binary signal that separates low- and high-search-cost consumers."
+  },
+  {
+    "objectID": "index.html#work-in-progress",
+    "href": "index.html#work-in-progress",
+    "title": "Laurenz Marstaller",
+    "section": "Work in Progress",
+    "text": "Work in Progress\n\n\n\n\nOngoing project\n\nStructural estimation · Auctions\n\n\nStructural Estimation of Asymmetric IPV First-Price Auctions with Winner-Only Bid Data\nReplication package\n\n\n\nView the research page →"
   }
 ]
