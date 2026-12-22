@@ -55,7 +55,7 @@ Structural estimation · Auctions
 ::: {.paper-body}
 ### Structural Estimation of Asymmetric IPV First-Price Auctions with Winner-Only Bid Data
 
-[Replication package](https://github.com/LaurenzMarstaller/asymmetric-auctions-replication){.paper-link}
+[Replication package](https://github.com/LaurenzMarstaller/asymmetric-auctions-replication/releases/tag/figure-1-fonts-20261222){.paper-link} · [Source code](https://github.com/LaurenzMarstaller/asymmetric-auctions-replication){.paper-link}
 :::
 :::
 :::
